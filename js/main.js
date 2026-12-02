@@ -208,27 +208,26 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       try {
-        // Endpoint FormSubmit: após a primeira ativação no seu e-mail, pode substituir
-        // o destinatário pelo código anónimo fornecido pelo FormSubmit para ocultá-lo também no código.
-        const dest = atob('dmlhcGl6YUBnbWFpbC5jb20=');
-        const response = await fetch(`https://formsubmit.co/ajax/${dest}`, {
+        const response = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
             Accept: 'application/json',
           },
           body: JSON.stringify({
+            access_key: 'd5678c12-baf4-4ebb-ba15-f747eb90904c',
+            from_name: 'Portfólio Viviane Gonçalves',
+            subject: `[Portfólio] ${assunto}`,
             name: nome,
             email: email,
-            _replyto: email,
-            _subject: `[Portfólio] ${assunto}`,
             assunto: assunto,
             message: mensagem,
-            _template: 'table',
+            botcheck: false,
           }),
         });
 
-        if (response.ok) {
+        const result = await response.json();
+        if (response.ok && result.success) {
           formFeedback.textContent = `Obrigada, ${nome}! A sua mensagem foi enviada com sucesso. Responderei com a maior brevidade.`;
           formFeedback.classList.add('visible');
           contactForm.reset();
