@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estágio &amp; Contacto — Viviane Gonçalves | UX/UI Design &amp; Programação</title>
+  <meta name="description" content="Entre em contacto com Viviane Gonçalves para oportunidades de estágio curricular em UX/UI Design. Viseu, Portugal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">V</span>
+        <span>Viviane Gonçalves</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="jornada.html">A Minha Jornada</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="galeria.html">Galeria UX/UI</a></li>
+          <li><a href="contacto.html" class="nav-cta active">Estágio &amp; Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          Disponível para Estágio Curricular
+        </div>
+        <h1>Vamos <em class="editorial-italic">conversar</em> sobre a sua equipa?</h1>
+        <p class="lead" style="margin-top: 1rem; max-width: 62ch;">
+          Estou à procura de uma oportunidade de <strong>estágio curricular em UX/UI Design</strong> onde possa contribuir com empatia, dedicação e visão técnica em Programação — e apresentar os meus projetos em detalhe durante uma entrevista.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- Informações Públicas Seguras (sem expor e-mail nem telemóvel) -->
+        <div class="reveal">
+          <span class="eyebrow">Estágio Curricular</span>
+          <h2>Fale comigo de forma rápida e segura</h2>
+          <p style="margin-top: 0.75rem; color: var(--ink-soft);">
+            Utilize o formulário ao lado para enviar convites para entrevistas, pedidos de apresentação dos projetos reservados ou informações sobre oportunidades de estágio.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <div class="contact-item-left">
+                <div class="contact-icon" style="background: var(--sage-soft); color: var(--sage);" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <small>Localização &amp; Modalidade</small>
+                  <strong>Viseu, Portugal · Presencial, Híbrido ou Remoto</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-left">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                  </svg>
+                </div>
+                <div>
+                  <small>Objetivo</small>
+                  <strong>Estágio Curricular em UX/UI Design</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-left">
+                <div class="contact-icon" style="background: var(--sage-soft); color: var(--sage);" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                  </svg>
+                </div>
+                <div>
+                  <small>Privacidade &amp; Resposta</small>
+                  <strong>Contacto direto e CV completo enviados após a primeira mensagem</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário de Mensagem (envio direto sem expor dados pessoais) -->
+        <form class="contact-form reveal" id="contact-form">
+          <div>
+            <h3>Enviar uma mensagem</h3>
+            <p style="font-size: 0.9rem; color: var(--ink-soft); margin-top: 0.3rem;">
+              A sua mensagem é encaminhada diretamente para mim e responderei com a maior brevidade.
+            </p>
+          </div>
+
+          <!-- Proteção anti-spam invisível -->
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+          <div class="form-group">
+            <label for="nome">O seu nome ou empresa</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex.: Ana Silva — Estúdio Criativo" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">O seu e-mail de contacto</label>
+            <input type="email" id="email" name="email" placeholder="ana@empresa.pt" required>
+          </div>
+
+          <div class="form-group">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto">
+              <option value="Oportunidade de Estágio Curricular">Oportunidade de Estágio Curricular</option>
+              <option value="Convite para Entrevista / Apresentação de Projetos">Convite para Entrevista / Apresentação de Projetos</option>
+              <option value="Pedido de CV em PDF">Pedido de CV em PDF</option>
+              <option value="Outro Assunto">Outro Assunto</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte-me um pouco sobre a equipa ou a oportunidade de estágio..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="submit-btn" style="width: 100%;">
+            Enviar Mensagem →
+          </button>
+
+          <div class="form-feedback" id="form-feedback" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Viviane Gonçalves · UX/UI Design &amp; Programação · Viseu, Portugal</p>
+      <div class="footer-links">
+        <a href="index.html">Início</a>
+        <a href="jornada.html">A Minha Jornada</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="galeria.html">Galeria UX/UI</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
